@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sunnyweng&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1033, Total Commits  (last year) : 2382, Total PRs: 575, Total PRs Merged: 533, Total PRs Reviewed: 4, Total Issues: 242, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 1033, Total Commits  (last year) : 2394, Total PRs: 575, Total PRs Merged: 533, Total PRs Reviewed: 4, Total Issues: 242, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 9.846252571866868;
+        stroke-dashoffset: 9.827343026925528;
       }
     }
   
